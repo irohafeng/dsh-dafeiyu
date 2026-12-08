@@ -1,0 +1,27 @@
+# 依赖
+node_modules/
+
+# 打包产物
+*.tgz
+*.zip
+dist/
+
+# 开发资料，不进仓库
+memory/
+_ref/
+记忆设计.md
+样例记忆.jsonl
+
+# 版本说明，等 1.0.0 再写
+README.md
+CHANGELOG.md
+
+# 自己用的笔记，不上 GitHub
+DEV.md
+独处设计.md
+
+# 日志和临时文件
+*.log
+待补.jsonl
+.DS_Store
+Thumbs.db
